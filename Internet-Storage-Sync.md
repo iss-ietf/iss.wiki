@@ -21,7 +21,7 @@ http://datatracker.ietf.org/doc/draft-cui-iss-problem/
 
  - **Related WG**
 
-   - [DACADE](http://datatracker.ietf.org/wg/decade/charter/)
+   - [DECADE](http://datatracker.ietf.org/wg/decade/charter/)
 
      The DECADE (Decoupled Application Data Enroute) tries to access in-network storage by using open and standard protocols for P2P applications. 
 
