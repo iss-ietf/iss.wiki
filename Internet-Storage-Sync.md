@@ -35,12 +35,14 @@ http://datatracker.ietf.org/doc/draft-cui-iss-problem/
  
    - [rsync] (https://en.wikipedia.org/wiki/Rsync)
 
-     rsync is a free software system to sync the files and directories the two computer systems.
-
+     rsync is an open source utility to provide the fast incremental file transfer. rsync is freely available under the GNU General Public License. Currently, Rsync 2.6.0 has been released. The rsync can be download: https://rsync.samba.org/.
+     The rsync utility use the the rsync algorithm, a classical type of delta encoding is used to minimize the network usage. The rsync algorithm achieves efficiently transmitting a structure (such as a file) across a communication link when the destination computer already has a similar, but not identical version of the same structure.
+     The rsync utility is typically used to synchronize files and directions between two different systems. And currently, there has been many rsync applications, such as Acrosync, Cwrsync, Grsync and so on.  
+         
    - [WebDAV] (http://www.webdav.org/)
     
-     WebDAV (Web-based Distributed Authoring and Versioning) extends the HTTP protocol to enable users to collaboratively edit and manage files on the remote web servers.
- 
+     WebDAV (Web-based Distributed Authoring and Versioning) extends the HTTP protocol to enable users to collaboratively edit and manage files on the remote web servers. The WebDAV protocol specification has been approved by the Internet Engineering Task Force as [RFC4918] (http://www.ietf.org/rfc/rfc4918.txt). WebDAV protocol is an extension to the HTTP/1.1 to allow clients to perform remote Web content authoring operations. The related open source and project can be download: http://www.webdav.org/projects/. 
+     
    - [Seafile](https://www.seafile.com/)
 
      Seafile is a file hosting software system, which is free and open-source. Users are enabled to host their own Seafile servers.
@@ -61,6 +63,8 @@ http://datatracker.ietf.org/doc/draft-cui-iss-problem/
  - [Seafile](https://www.seafile.com/)
  - [Seafile wiki] (https://en.wikipedia.org/wiki/Seafile)
  - [rsync] (https://en.wikipedia.org/wiki/Rsync)
+ - [rsync download] (https://rsync.samba.org/)
  - [WebDAV] (http://www.webdav.org/)
+ - [RFC4918] (http://www.ietf.org/rfc/rfc4918.txt)
  - [ExpanDrive] (http://www.expandrive.com/)
  - [IFTTT] (http://ifttt.com/)
