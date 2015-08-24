@@ -57,7 +57,7 @@ http://datatracker.ietf.org/doc/draft-cui-iss-problem/
 
 **References**
   
- - [Decoupled Application Data Enroute (dacade)](http://datatracker.ietf.org/wg/decade/charter/)
+ - [Decoupled Application Data Enroute (decade)](http://datatracker.ietf.org/wg/decade/charter/)
  - [QuickSync: Improving Synchronization Efficiency for Mobile Cloud Storage Services](http://www.4over6.edu.cn/cuiyong/lunwen/QuickSync%20Improving%20Synchronization%20Efficiency%20for%20Mobile%20Cloud%20Storage%20Services.pdf)
  - [SNIA](http://www.snia.org/)
  - [Seafile](https://www.seafile.com/)
