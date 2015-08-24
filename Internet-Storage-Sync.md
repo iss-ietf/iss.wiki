@@ -10,7 +10,7 @@ The proposed ISS (Internet Storage Sync) aims to effectively solve the problems 
 
  - Complicated support for APIs;
  - Unavailable Cross-server Sync;
- - Redundant Similar Client;
+ - Redundant Similar Clients;
  - Different Capability Configurations and Implementations;
  - Challenges in Mobile and Wireless Environments;
 
