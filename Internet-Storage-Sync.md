@@ -73,6 +73,7 @@ http://datatracker.ietf.org/doc/draft-cui-iss-problem/
 
  - If you have any comments, please feel free to contact us: yong[AT]csnet1.cs.tsinghua.edu.cn
  - We also have a Non-WG mailing list for this topic, any interested people are welcome to subscribe it.
-   List address: storagesync@ietf.org
-   Archive: https://mailarchive.ietf.org/arch/search/?email_list=storagesync
-   To subscribe: https://www.ietf.org/mailman/listinfo/storagesync
+
+   - List address: storagesync@ietf.org
+   - Archive: https://mailarchive.ietf.org/arch/search/?email_list=storagesync
+   - To subscribe: https://www.ietf.org/mailman/listinfo/storagesync
