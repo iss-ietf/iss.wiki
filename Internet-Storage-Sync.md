@@ -68,3 +68,7 @@ http://datatracker.ietf.org/doc/draft-cui-iss-problem/
  - [RFC4918] (http://www.ietf.org/rfc/rfc4918.txt)
  - [ExpanDrive] (http://www.expandrive.com/)
  - [IFTTT] (http://ifttt.com/)
+
+**Contact Information**
+
+ - If you have any comments, please feel free to contact us: cuiyong[AT]tsinghua.edu.cn
