@@ -56,11 +56,11 @@ http://datatracker.ietf.org/doc/draft-cui-iss-problem/
 **Q&A**
  - **What are the differences between ISS and rsync/WebDAV**
 
-  The ISS (Internet Storage Sync) may seem similar to the previous work WebDAV in the IETF. First, We have to thank Marc and Julian for raising the issue in Prague. And we will explain the differences from two aspects: concept and technical field.
+  The ISS (Internet Storage Sync) may seem similar to the previous work WebDAV in the IETF. We have to thank Marc and Julian for raising the issue in Prague. 
 
-  First off, from the concept, ISS mainly provides users with remote storage capability. It focuses more on the data storage and backup. While WebDAV mainly focuses on the collaborative work on files. This does not mean ISS could not allow collaborative work or WebDAV cannot provide storage capability. But the different emphases do make their applicable data different. ISS may handle large data files more frequently while WebDAV is more appropriate for some kind of structured data (e.g. CalDAV is for some kind of scheduling data). In addition, WebDAV has a better performance on version control which is an important feature of collaborative work.
+  First off, from the concept, ISS mainly provides users with remote storage capability. It focuses more on the data storage and backup. While WebDAV mainly focuses on the collaborative work on files. This does not mean ISS could not allow collaborative work or WebDAV cannot provide storage capability. But the different emphases do make their applicable data different. ISS may handle large data files more frequently while WebDAV is more appropriate for some kind of structured data (e.g. CalDAV is for some kind of scheduling data). 
 
-  Secondly, from the technical field, both ISS and WebDAV are related to the HTTP. ISS are built on the HTTP and could implement several useful capabilities (i.e. chunking, bundling, deduplication, delta-encoding and compression) on it to improve the sync efficiency. However, WebDAV is a direct extension to the HTTP which misses the 5 typical capabilities. That explains why WebDAV does not behave well in large data file transfer. It is a wise choice to employ rsync over WebDAV since rsync is a well-known delta-encoding algorithm that implements the incremental sync. Due to rsync has already been implemented as an open source project, it is easy to achieve rsync over WebDAV. However, rsync over WebDAV still misses the remaining 4 key capabilities which are critical to the efficiency.
+  Rsync is a well-known delta-encoding algorithm that implements the incremental sync which could be employed in various application scenarios. Rsync over WebDAV improves the transfer efficiency of WebDAV. And Rsync is also implemented existing Internet Storage Services (i.e. Dropbox) to improve sync efficiency.
 
 **References**
   
