@@ -60,7 +60,7 @@ http://datatracker.ietf.org/doc/draft-cui-iss-problem/
 
   First off, from the concept, ISS mainly provides users with remote storage capability. It focuses more on the data storage and backup. While WebDAV mainly focuses on the collaborative work on files. This does not mean ISS could not allow collaborative work or WebDAV cannot provide storage capability. But the different emphases do make their applicable data different. ISS may handle large data files more frequently while WebDAV is more appropriate for some kind of structured data (e.g. CalDAV is for some kind of scheduling data). 
 
-  Rsync is a well-known delta-encoding algorithm that implements the incremental sync which could be employed in various application scenarios. Rsync over WebDAV improves the transfer efficiency of WebDAV. And Rsync is also implemented existing Internet Storage Services (i.e. Dropbox) to improve sync efficiency.
+  Rsync is a well-known delta-encoding algorithm that implements the incremental sync which could be employed in various application scenarios. Rsync over WebDAV improves the transfer efficiency of WebDAV. And rsync is also implemented existing Internet Storage Service (i.e. Dropbox) to improve sync efficiency.
 
 **References**
   
