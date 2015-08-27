@@ -68,7 +68,7 @@ http://datatracker.ietf.org/doc/draft-cui-iss-problem/
  - [Web-based Distributed Authoring and Versioning (WebDAV)] (http://www.webdav.org/)
  - [HTTP Extensions for Web Distributed Authoring and Versioning (WebDAV), RFC4918] (http://www.ietf.org/rfc/rfc4918.txt)
  - [ExpanDrive - Network Drive for the Cloud] (http://www.expandrive.com/)
- - [IFTTT] (http://ifttt.com/)
+ - [IFTTT - Connect the apps you love] (http://ifttt.com/)
 
 **Contact Information**
 
