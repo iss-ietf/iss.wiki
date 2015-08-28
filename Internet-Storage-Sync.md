@@ -65,6 +65,8 @@ http://datatracker.ietf.org/doc/draft-cui-iss-problem/
 
    - [IFTTT] (http://ifttt.com/)
 
+     IFTTT is a web-based service that allows users to create chains of simple conditional statements, called "recipes", which are triggered based on changes to other web services such as Dropbox, Google Drive and OneDrive.
+
 
 **Q&A**
 
