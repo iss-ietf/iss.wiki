@@ -54,7 +54,7 @@ Currently, the DECADE WG is a concluded WG in IETF.
 
      In summary, rsync is a well-known delta-encoding algorithm that implements the incremental sync which could be employed in various application scenarios. Rsync over WebDAV improves the transfer efficiency of WebDAV. And rsync is also implemented in existing Internet Storage Service (i.e. Dropbox) to improve sync efficiency. ISS may also employ such technique for a better performance.  
 
-#### **Selected Third Party Client**
+#### **Selected Third Party Clients**
 
 Third party clients can effectively improve the user experience when user tends to use multiple services. They provides users with multiple choices and control about how to access their data. However, both client developers and service providers suffer from complicated support for multiple APIs. The ISS would like to produce standard and open sync protocol which could make multiple APIs unnecessary or at least simplified.
 
