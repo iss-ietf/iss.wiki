@@ -35,7 +35,7 @@ Currently, the DECADE WG is a concluded WG in IETF.
 
       The SNIA (Storage Networking Industry Association) is a not-for-profit global organization, made up of member companies spanning the global storage market. SNIA's mission is to lead the storage industry in developing and promoting standards, technologies, and educational services to empower organizations in the management of information. 
 
-      The SNIA has established the Cloud Storage technology community, which develops the CDMI (Cloud Data Management Interface) standard. The CDMI is an ISO/IEC standard that enables cloud solution vendors to meeting the growing need of interoperability for data stored in the cloud. The latest version is CDMI v1.1.1 (http://www.snia.org/sites/default/files/CDMI_Spec_v1.1.1.pdf). It is a huge and complicated work which pays emphasis on the data storage and APIs. It is primarily related to data, storage, information management and makes efforts to address such challenges as interoperability, usability and complexity. It defines detailed specifications of how to access and manage data stored remotely. 
+      The SNIA develops the CDMI (Cloud Data Management Interface) standard which is an ISO/IEC standard that enables cloud solution vendors to meeting the growing need of interoperability for data stored in the cloud. The latest version is CDMI v1.1.1 (http://www.snia.org/sites/default/files/CDMI_Spec_v1.1.1.pdf). It is a huge and complicated work which pays emphasis on the data storage and APIs. It is primarily related to data, storage, information management and makes efforts to address such challenges as interoperability, usability and complexity. It defines detailed specifications of how to access and manage data stored remotely. 
 
       However, compared with CDMI, the ISS work would focus more on the sync protocol itself and the corresponding data transfer process. That is to say, the ISS is more about the sync process of a data file and aims to standardize the sync protocol.
  
@@ -44,7 +44,7 @@ Currently, the DECADE WG is a concluded WG in IETF.
 
    - [WebDAV](http://www.webdav.org/)
     
-     WebDAV (Web-based Distributed Authoring and Versioning) extends the HTTP protocol to enable users to collaboratively edit and manage files on the remote web servers. The WebDAV protocol specification has been approved by the Internet Engineering Task Force as [RFC4918] (http://www.ietf.org/rfc/rfc4918.txt). WebDAV protocol is an extension to the HTTP/1.1 to allow clients to perform remote Web content authoring operations. The related open source and project can be download: http://www.webdav.org/projects/. 
+     WebDAV (Web-based Distributed Authoring and Versioning) extends the HTTP protocol to enable users to collaboratively edit and manage files on the remote web servers. The WebDAV protocol specification has been approved by the Internet Engineering Task Force as [RFC4918] (http://www.ietf.org/rfc/rfc4918.txt).
 
      WebDAV mainly focuses on the collaborative work on files. Important features that could be provided by WebDAV include authoring and versioning. WebDAV is more appropriate for some kind of structured data (e.g. CalDAV is for some kind of scheduling data). Compared with WebDAV, ISS may handle large data files more frequently and focus more on the remote data sync capability.
  
