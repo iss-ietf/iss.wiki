@@ -50,9 +50,7 @@ Currently, the DECADE WG is a concluded WG in IETF.
  
    - [rsync] (https://en.wikipedia.org/wiki/Rsync)
 
-     rsync is an open source utility to provide the fast incremental file transfer. rsync is freely available under the GNU General Public License. Currently, Rsync 2.6.0 has been released. The rsync can be download: https://rsync.samba.org/.
-
-     The rsync utility use the the rsync algorithm, a classical type of delta encoding is used to minimize the network usage. The rsync algorithm achieves efficiently transmitting a structure (such as a file) across a communication link when the destination computer already has a similar, but not identical version of the same structure. It is typically used to synchronize files and directions between two different systems. And currently, there has been many rsync applications, such as Acrosync, Cwrsync, Grsync and so on.
+     Rsync, a classical type of delta encoding, is used to minimize the network usage. The rsync algorithm achieves efficiently transmitting a structure (such as a file) across a communication link when the destination computer already has a similar, but not identical version of the same structure. It is typically used to synchronize files and directions between two different systems. And currently, there has been many rsync applications, such as Acrosync, Cwrsync, Grsync and so on.
 
      In summary, rsync is a well-known delta-encoding algorithm that implements the incremental sync which could be employed in various application scenarios. Rsync over WebDAV improves the transfer efficiency of WebDAV. And rsync is also implemented in existing Internet Storage Service (i.e. Dropbox) to improve sync efficiency. ISS may also employ such technique for a better performance.  
 
