@@ -27,7 +27,7 @@ http://datatracker.ietf.org/doc/draft-cui-iss-problem/
 storage, as well as control resources (e.g., bandwidth, connections) consumed by peers in a P2P application.
 Currently, the DECADE WG is a concluded WG in IETF.
 
-     Compared with DECADE WG, ISS focus on the internet storage sync for client-server applications, not P2P applications. 
+     Compared with DECADE WG, ISS focuses on the internet storage sync for client-server applications, not P2P applications. 
 
  - **Related Other Standard Organization**
    
