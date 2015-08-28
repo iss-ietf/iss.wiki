@@ -33,7 +33,7 @@ http://datatracker.ietf.org/doc/draft-cui-iss-problem/
  
  - **Related Techniques**
 
-   - [WebDAV] (http://www.webdav.org/)
+   - [WebDAV](http://www.webdav.org/)
     
      WebDAV (Web-based Distributed Authoring and Versioning) extends the HTTP protocol to enable users to collaboratively edit and manage files on the remote web servers. The WebDAV protocol specification has been approved by the Internet Engineering Task Force as [RFC4918] (http://www.ietf.org/rfc/rfc4918.txt). WebDAV protocol is an extension to the HTTP/1.1 to allow clients to perform remote Web content authoring operations. The related open source and project can be download: http://www.webdav.org/projects/. 
 
@@ -50,7 +50,7 @@ http://datatracker.ietf.org/doc/draft-cui-iss-problem/
  - **Open Source Internet Storage Project**     
    - [Seafile](https://www.seafile.com/)
 
-     Seafile is a file hosting software system, which is free and open-source. Users are enabled to host their own Seafile servers.
+     Seafile is an open source cloud storage system with features on privacy protection and teamwork. Collections of files are called libraries, and each library can be synced separately. A library can also be encrypted with a user chosen password. Seafile also allows users to create groups and easily sharing files into groups. It has various clients for different platforms. In its client for Windows, it implements deduplication capability to improve the sync efficiency.
 
  - **Selected Third Party Client**
    
