@@ -62,7 +62,7 @@ Currently, the DECADE WG is a concluded WG in IETF.
      Seafile is an open source cloud storage system with features on privacy protection and teamwork. Collections of files are called libraries, and each library can be synced separately. A library can also be encrypted with a user chosen password. Seafile also allows users to create groups and easily sharing files into groups. It has various clients for different platforms. In its client for Windows, it implements deduplication capability to improve the sync efficiency.
 
 #### **Selected Third Party Client**
-     Third party clients can effectively improve the user experience when user tends to use multiple services. It provide 
+   - Third party clients can effectively improve the user experience when user tends to use multiple services. They provides users with multiple choices and control about how to access their data. However, both client developers and service providers suffer complicated support for multiple APIs. The ISS would like to produce standard and open sync protocol which could make multiple APIs unnecessary or at least simplified.
    
    - [ExpanDrive] (http://www.expandrive.com/)
 
