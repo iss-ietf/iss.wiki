@@ -67,7 +67,7 @@ http://datatracker.ietf.org/doc/draft-cui-iss-problem/
  - [A First Look at Mobile Cloud Storage Services: Architecture, Experimentation and Challenge] (http://www.4over6.edu.cn/cuiyong/lunwen/A%20First%20Look%20at%20Mobile%20Cloud%20Storage%20Services%20Architecture%20Experimentation%20and%20Challenge.pdf)
  - [Storage Networking Industry Association (SNIA)](http://www.snia.org/)
  - [Seafile](https://www.seafile.com/)
- - [Seafile Wikipadia] (https://en.wikipedia.org/wiki/Seafile)
+ - [Seafile Source Code] (https://github.com/haiwen/seafile)
  - [rsync Wikipedia] (https://en.wikipedia.org/wiki/Rsync)
  - [rsync Download Link] (https://rsync.samba.org/)
  - [Web-based Distributed Authoring and Versioning (WebDAV)] (http://www.webdav.org/)
