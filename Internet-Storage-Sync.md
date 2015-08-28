@@ -56,11 +56,6 @@ Currently, the DECADE WG is a concluded WG in IETF.
 
      In summary, rsync is a well-known delta-encoding algorithm that implements the incremental sync which could be employed in various application scenarios. Rsync over WebDAV improves the transfer efficiency of WebDAV. And rsync is also implemented in existing Internet Storage Service (i.e. Dropbox) to improve sync efficiency. ISS may also employ such technique for a better performance.  
 
-#### **Open Source Internet Storage Project**     
-   - [Seafile](https://www.seafile.com/)
-
-     Seafile is an open source cloud storage system with features on privacy protection and teamwork. Collections of files are called libraries, and each library can be synced separately. A library can also be encrypted with a user chosen password. Seafile also allows users to create groups and easily sharing files into groups. It has various clients for different platforms. In its client for Windows, it implements deduplication capability to improve the sync efficiency.
-
 #### **Selected Third Party Client**
 
 Third party clients can effectively improve the user experience when user tends to use multiple services. They provides users with multiple choices and control about how to access their data. However, both client developers and service providers suffer from complicated support for multiple APIs. The ISS would like to produce standard and open sync protocol which could make multiple APIs unnecessary or at least simplified.
@@ -75,6 +70,10 @@ The following are some famous and popular third party clients.
 
      IFTTT is a web-based service that allows users to create chains of simple conditional statements, called "recipes", which are triggered based on changes to other web services such as Dropbox, Google Drive and OneDrive.
 
+#### **Open Source Internet Storage Project**     
+   - [Seafile](https://www.seafile.com/)
+
+     Seafile is an open source cloud storage system with features on privacy protection and teamwork. Collections of files are called libraries, and each library can be synced separately. A library can also be encrypted with a user chosen password. Seafile also allows users to create groups and easily sharing files into groups. It has various clients for different platforms. In its client for Windows, it implements deduplication capability to improve the sync efficiency.
 
 #### **Q&A**
 
