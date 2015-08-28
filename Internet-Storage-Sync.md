@@ -23,7 +23,11 @@ http://datatracker.ietf.org/doc/draft-cui-iss-problem/
 
    - [DECADE](http://datatracker.ietf.org/wg/decade/charter/)
 
-     The DECADE (Decoupled Application Data Enroute) tries to access in-network storage by using open and standard protocols for P2P applications. 
+     The DECADE (Decoupled Application Data Enroute) tries to access in-network storage by using open and standard protocols for P2P applications. P2P applications can store and retrieve content in the in-network
+storage, as well as control resources (e.g., bandwidth, connections) consumed by peers in a P2P application.
+Currently, the DECADE WG is a concluded WG in IETF.
+
+    Compared with DECADE WG, ISS focus on the internet storage sync for client-server applications, not P2P applications. 
 
  - **Related Other Standard Organization**
    
