@@ -42,7 +42,7 @@ http://datatracker.ietf.org/doc/draft-cui-iss-problem/
     
      WebDAV (Web-based Distributed Authoring and Versioning) extends the HTTP protocol to enable users to collaboratively edit and manage files on the remote web servers. The WebDAV protocol specification has been approved by the Internet Engineering Task Force as [RFC4918] (http://www.ietf.org/rfc/rfc4918.txt). WebDAV protocol is an extension to the HTTP/1.1 to allow clients to perform remote Web content authoring operations. The related open source and project can be download: http://www.webdav.org/projects/. 
 
-     WebDAV mainly focuses on the collaborative work on files. Important features that could be provided by WebDAV include authoring and versioning. WebDAV is more appropriate for some kind of structured data (e.g. CalDAV is for some kind of scheduling data). Compared with WebDAV, ISS may handle large data files more frequently.
+     WebDAV mainly focuses on the collaborative work on files. Important features that could be provided by WebDAV include authoring and versioning. WebDAV is more appropriate for some kind of structured data (e.g. CalDAV is for some kind of scheduling data). Compared with WebDAV, ISS may handle large data files more frequently and focus more on the remote data sync capability.
  
    - [rsync] (https://en.wikipedia.org/wiki/Rsync)
 
