@@ -63,7 +63,9 @@ Currently, the DECADE WG is a concluded WG in IETF.
 
 #### **Selected Third Party Client**
 
-     Third party clients can effectively improve the user experience when user tends to use multiple services. They provides users with multiple choices and control about how to access their data. However, both client developers and service providers suffer from complicated support for multiple APIs. The ISS would like to produce standard and open sync protocol which could make multiple APIs unnecessary or at least simplified.
+Third party clients can effectively improve the user experience when user tends to use multiple services. They provides users with multiple choices and control about how to access their data. However, both client developers and service providers suffer from complicated support for multiple APIs. The ISS would like to produce standard and open sync protocol which could make multiple APIs unnecessary or at least simplified.
+
+In the following you could find some famous and popular third party clients.
    
    - [ExpanDrive] (http://www.expandrive.com/)
 
