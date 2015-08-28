@@ -6,7 +6,7 @@ In the recent years, Internet-based storage services have gained huge success. I
 
 The proposed ISS (Internet Storage Sync) aims to effectively solve the problems by defining open and standard sync protocols. 
 
-## **Current Problems**
+#### **Current Problems**
 
  - Complicated Support for APIs;
  - Unavailable Cross-server Sync;
@@ -17,7 +17,7 @@ The proposed ISS (Internet Storage Sync) aims to effectively solve the problems 
 An Internet draft outlines those problems could be found:
 http://datatracker.ietf.org/doc/draft-cui-iss-problem/
 
-## **Existing Technology Comparison**
+#### **Existing Technology Comparison**
 
  - **Related IETF WG**
 
@@ -52,12 +52,12 @@ http://datatracker.ietf.org/doc/draft-cui-iss-problem/
 
      In summary, rsync is a well-known delta-encoding algorithm that implements the incremental sync which could be employed in various application scenarios. Rsync over WebDAV improves the transfer efficiency of WebDAV. And rsync is also implemented in existing Internet Storage Service (i.e. Dropbox) to improve sync efficiency. ISS may also employ such technique for a better performance.  
 
-## **Open Source Internet Storage Project**     
+#### **Open Source Internet Storage Project**     
    - [Seafile](https://www.seafile.com/)
 
      Seafile is an open source cloud storage system with features on privacy protection and teamwork. Collections of files are called libraries, and each library can be synced separately. A library can also be encrypted with a user chosen password. Seafile also allows users to create groups and easily sharing files into groups. It has various clients for different platforms. In its client for Windows, it implements deduplication capability to improve the sync efficiency.
 
-## **Selected Third Party Client**
+#### **Selected Third Party Client**
      Third party clients can effectively improve the user experience when user tends to use multiple services. It provide 
    
    - [ExpanDrive] (http://www.expandrive.com/)
@@ -69,9 +69,9 @@ http://datatracker.ietf.org/doc/draft-cui-iss-problem/
      IFTTT is a web-based service that allows users to create chains of simple conditional statements, called "recipes", which are triggered based on changes to other web services such as Dropbox, Google Drive and OneDrive.
 
 
-## **Q&A**
+#### **Q&A**
 
-## **References**
+#### **References**
   
  - [Decoupled Application Data Enroute (decade)](http://datatracker.ietf.org/wg/decade/charter/)
  - [QuickSync: Improving Synchronization Efficiency for Mobile Cloud Storage Services](http://www.4over6.edu.cn/cuiyong/lunwen/QuickSync%20Improving%20Synchronization%20Efficiency%20for%20Mobile%20Cloud%20Storage%20Services.pdf)
@@ -86,7 +86,7 @@ http://datatracker.ietf.org/doc/draft-cui-iss-problem/
  - [ExpanDrive - Network Drive for the Cloud] (http://www.expandrive.com/)
  - [IFTTT - Connect the apps you love] (http://ifttt.com/)
 
-## **Contact Information**
+#### **Contact Information**
 
  - If you have any comments, please feel free to contact us: yong[AT]csnet1.cs.tsinghua.edu.cn
  - We also have a Non-WG mailing list for this topic, any interested people are welcome to subscribe it.
