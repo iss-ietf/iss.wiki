@@ -77,16 +77,13 @@ The following are some famous and popular third party clients.
 
 #### **References**
   
- - [Decoupled Application Data Enroute (decade)](http://datatracker.ietf.org/wg/decade/charter/)
  - [QuickSync: Improving Synchronization Efficiency for Mobile Cloud Storage Services](http://www.4over6.edu.cn/cuiyong/lunwen/QuickSync%20Improving%20Synchronization%20Efficiency%20for%20Mobile%20Cloud%20Storage%20Services.pdf)
  - [A First Look at Mobile Cloud Storage Services: Architecture, Experimentation and Challenge] (http://www.4over6.edu.cn/cuiyong/lunwen/A%20First%20Look%20at%20Mobile%20Cloud%20Storage%20Services%20Architecture%20Experimentation%20and%20Challenge.pdf)
+ - [Decoupled Application Data Enroute (decade)](http://datatracker.ietf.org/wg/decade/charter/)
  - [Storage Networking Industry Association (SNIA)](http://www.snia.org/)
- - [Seafile](https://www.seafile.com/)
  - [Seafile Source Code] (https://github.com/haiwen/seafile)
- - [rsync Wikipedia] (https://en.wikipedia.org/wiki/Rsync)
  - [rsync Download Link] (https://rsync.samba.org/)
  - [Web-based Distributed Authoring and Versioning (WebDAV)] (http://www.webdav.org/)
- - [HTTP Extensions for Web Distributed Authoring and Versioning (WebDAV), RFC4918] (http://www.ietf.org/rfc/rfc4918.txt)
  - [ExpanDrive - Network Drive for the Cloud] (http://www.expandrive.com/)
  - [IFTTT - Connect the apps you love] (http://ifttt.com/)
 
