@@ -29,7 +29,7 @@ http://datatracker.ietf.org/doc/draft-cui-iss-problem/
    
    - [SNIA](http://www.snia.org/)
 
-     The SNIA (Storage Networking Industry Association) has develope the CDMI (Cloud Data Mamangement Interface) protocol;
+      The SNIA (Storage Networking Industry Association) is a not-for-profit global organization, made up of member companies spanning the global storage market. SNIA's mission is to lead the storage industry in developing and promoting standards, technologies, and educational services to empower organizations in the management of information. The SNIA has established the Cloud Storage technology community, which develop the CDMI (Cloud Data Management Interface) standard. The CDMI is an ISO/IEC standard that enables cloud solution vendors to meeting the growing need of interoperability for data stored in the cloud. According to our [QuickSync] (http://www.4over6.edu.cn/cuiyong/lunwen/QuickSync%20Improving%20Synchronization%20Efficiency%20for%20Mobile%20Cloud%20Storage%20Services.pdf) and [A First Look at Mobile Cloud Storage Services] (http://www.4over6.edu.cn/cuiyong/lunwen/A%20First%20Look%20at%20Mobile%20Cloud%20Storage%20Services%20Architecture%20Experimentation%20and%20Challenge.pdf) measurement results, the current technology is not efficient enough. Compared with CNMI standard, the ISS will develop more efficient Internet storage sync protocol in IETF.;
  
  - **Related Techniques**
 
