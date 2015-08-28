@@ -52,12 +52,12 @@ http://datatracker.ietf.org/doc/draft-cui-iss-problem/
 
      In summary, rsync is a well-known delta-encoding algorithm that implements the incremental sync which could be employed in various application scenarios. Rsync over WebDAV improves the transfer efficiency of WebDAV. And rsync is also implemented in existing Internet Storage Service (i.e. Dropbox) to improve sync efficiency.  
 
- - **Open Source Internet Storage Project**     
+**Open Source Internet Storage Project**     
    - [Seafile](https://www.seafile.com/)
 
      Seafile is an open source cloud storage system with features on privacy protection and teamwork. Collections of files are called libraries, and each library can be synced separately. A library can also be encrypted with a user chosen password. Seafile also allows users to create groups and easily sharing files into groups. It has various clients for different platforms. In its client for Windows, it implements deduplication capability to improve the sync efficiency.
 
- - **Selected Third Party Client**
+**Selected Third Party Client**
    
    - [ExpanDrive] (http://www.expandrive.com/)
 
