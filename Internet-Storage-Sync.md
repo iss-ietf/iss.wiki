@@ -33,7 +33,7 @@ Currently, the DECADE WG is a concluded WG in IETF.
 
      NFSV4 is an active WG for the maintenance and deployment of [NFS Version 4] (http://datatracker.ietf.org/doc/rfc7530/). NFS (Network File System) is some kind of distributed file system that enables users to store or access files on a network as is they are manipulating local files. The goal of NFS is to achieve file and resource sharing in a network (both LAN and WAN). In this way, some storage devices could also be shared among multiple users. NFS is just a file system without any transfer capability, thus it makes use of RPC protocol to fulfill the file sharing process.
 
-     Not like NFS is aiming at file sharing that saves network resources, Internet storage services' goal is to provide individuals or enterprises with remote storage capability. Internet storage services also offer sharing function but mainly for collaborative editing and providing copies. Besides, the ISS would not define a file system but a standard transmission (sync) protocol. 
+     Not like NFS is aiming at file sharing that saves network resources, Internet storage services' goal is to provide individuals or enterprises with remote storage capability. Internet storage services also offer sharing function but mainly for collaborative editing and providing copies. Besides, the ISS would not define a file system but a standard transmission (sync) protocol.
 
  - **Related Other Standard Organization**
    
