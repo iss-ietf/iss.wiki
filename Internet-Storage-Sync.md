@@ -29,6 +29,13 @@ Currently, the DECADE WG is a concluded WG in IETF.
 
      Compared with DECADE WG, ISS focuses on the Internet storage sync for client-server applications, not P2P applications. 
 
+   - [WebDAV](http://www.webdav.org/)
+    
+     WebDAV (Web-based Distributed Authoring and Versioning) extends the HTTP protocol to enable users to collaboratively edit and manage files on the remote web servers. The WebDAV protocol specification has been approved by the Internet Engineering Task Force as [RFC4918] (http://www.ietf.org/rfc/rfc4918.txt).
+
+     WebDAV mainly focuses on the collaborative work on files. Important features that could be provided by WebDAV include authoring and versioning. WebDAV is more appropriate for some kind of structured data (e.g. CalDAV is for some kind of scheduling data). Compared with WebDAV, ISS may handle large data files more frequently and focus more on the remote data sync capability.
+ 
+
    - [NFSV4](http://datatracker.ietf.org/wg/nfsv4/charter/)
 
      NFSV4 is an active WG for the maintenance and deployment of [NFS Version 4] (http://datatracker.ietf.org/doc/rfc7530/). NFS (Network File System) is some kind of distributed file system that enables users to store or access files on a network as is they are manipulating local files. The goal of NFS is to achieve file and resource sharing in a network (both LAN and WAN). In this way, some storage devices could also be shared among multiple users. NFS is just a file system without any transfer capability, thus it makes use of RPC protocol to fulfill the file sharing process.
@@ -48,12 +55,6 @@ Currently, the DECADE WG is a concluded WG in IETF.
  
  - **Related Techniques**
 
-   - [WebDAV](http://www.webdav.org/)
-    
-     WebDAV (Web-based Distributed Authoring and Versioning) extends the HTTP protocol to enable users to collaboratively edit and manage files on the remote web servers. The WebDAV protocol specification has been approved by the Internet Engineering Task Force as [RFC4918] (http://www.ietf.org/rfc/rfc4918.txt).
-
-     WebDAV mainly focuses on the collaborative work on files. Important features that could be provided by WebDAV include authoring and versioning. WebDAV is more appropriate for some kind of structured data (e.g. CalDAV is for some kind of scheduling data). Compared with WebDAV, ISS may handle large data files more frequently and focus more on the remote data sync capability.
- 
    - [rsync] (https://en.wikipedia.org/wiki/Rsync)
 
      Rsync, a classical type of delta encoding, is used to minimize the network usage. The rsync algorithm achieves efficiently transmitting a structure (such as a file) across a communication link when the destination computer already has a similar, but not identical version of the same structure. It is typically used to synchronize files and directions between two different systems. And currently, there has been many rsync applications, such as Acrosync, Cwrsync, Grsync and so on.
