@@ -88,6 +88,7 @@ The following are some famous and popular third party clients.
  - [A First Look at Mobile Cloud Storage Services: Architecture, Experimentation and Challenge] (http://www.4over6.edu.cn/cuiyong/lunwen/A%20First%20Look%20at%20Mobile%20Cloud%20Storage%20Services%20Architecture%20Experimentation%20and%20Challenge.pdf)
  - [Decoupled Application Data Enroute (decade)](http://datatracker.ietf.org/wg/decade/charter/)
  - [Web-based Distributed Authoring and Versioning (WebDAV)] (http://www.webdav.org/)
+ - [Network File System Version 4 (NFSV4)](http://datatracker.ietf.org/wg/nfsv4/charter/)
  - [Storage Networking Industry Association (SNIA)](http://www.snia.org/)
  - [Seafile Source Code] (https://github.com/haiwen/seafile)
  - [rsync Download Link] (https://rsync.samba.org/)
